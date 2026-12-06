@@ -25,7 +25,7 @@ categories = ["os::windows-apis", "api-bindings"]
 # `Win32Error::last` reads it. Test-only, and only on Windows: the types are portable, and this is
 # the one test that needs the Windows thread state.
 [target.'cfg(windows)'.dev-dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = ["Win32_Foundation"]
 

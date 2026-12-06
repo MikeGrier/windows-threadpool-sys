@@ -72,7 +72,7 @@ win-pipes-sys = { path = "../win-pipes-sys" }
 # behaviour rather than pin it. A dev-dependency, so no consumer
 # inherits the feature.
 [dev-dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 # `Win32_Foundation` is named here rather than inherited from the dependency
 # below: reading an entry has to clear and re-read the last error to tell an

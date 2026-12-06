@@ -94,7 +94,7 @@ trace = [
 	"windows-sys/Win32_System_Kernel",
 ]
 [dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = [
 	"Win32_Foundation",
@@ -119,7 +119,7 @@ path = "../windows-overlapped-io-sys"
 features = ["fs", "test-util"]
 
 [dev-dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = [
 	"Win32_Foundation",

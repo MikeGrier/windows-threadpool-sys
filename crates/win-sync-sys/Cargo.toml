@@ -31,7 +31,7 @@ win-shared-os-owned-handle = { version = "0.1.0", path = "../win-shared-os-owned
 # `Win32_System_SystemServices` is `MAXIMUM_WAIT_OBJECTS`, the most handles one wait takes.
 # `Win32_Security` is there only because `CreateEventW`'s attributes parameter
 # is a `SECURITY_ATTRIBUTES` pointer, and the binding is gated on it.
-windows-sys = { version = "0.61.2", default-features = false, features = [
+windows-sys = { version = "0.101.0", default-features = false, features = [
 	"Win32_Foundation",
 	"Win32_Security",
 	"Win32_System_SystemServices",

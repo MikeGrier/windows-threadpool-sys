@@ -258,7 +258,7 @@ serde = "1.0"
 serde_json = "1.0"
 
 [dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = [
 	"Win32_Foundation",

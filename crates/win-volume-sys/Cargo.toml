@@ -35,7 +35,7 @@ io-buffers = { version = "0.1.0", path = "../io-buffers" }
 # is the event a call waits on, and `Win32_Security` is there only because `CreateEventW`'s
 # attributes parameter is a `SECURITY_ATTRIBUTES` pointer. `Win32_Storage_Vhd` is
 # `GetStorageDependencyInformation` and the structures it fills.
-windows-sys = { version = "0.61.2", default-features = false, features = [
+windows-sys = { version = "0.101.0", default-features = false, features = [
 	"Win32_Foundation",
 	"Win32_Security",
 	"Win32_Storage_FileSystem",
@@ -54,7 +54,7 @@ windows-sys = { version = "0.61.2", default-features = false, features = [
 win-pipes-sys = { path = "../win-pipes-sys" }
 
 [dev-dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = ["Win32_Foundation"]
 

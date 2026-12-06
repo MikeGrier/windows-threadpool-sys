@@ -24,7 +24,7 @@ publish = false
 # guard is against a future version giving `default` contents, not against
 # anything present. Being the workspace's lone outlier would otherwise read as a
 # deliberate exception and invite someone to work out why.
-windows-sys = { version = "0.61.2", default-features = false, features = [
+windows-sys = { version = "0.101.0", default-features = false, features = [
 	"Win32_Foundation",
 	"Win32_System_Memory",
 	"Win32_System_SystemInformation",

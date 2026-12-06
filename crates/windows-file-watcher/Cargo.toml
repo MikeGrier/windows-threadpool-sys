@@ -126,7 +126,7 @@ serde = { version = "1.0", features = ["derive"], optional = true }
 serde_json = { version = "1.0", optional = true }
 
 [dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 # Win32_Security is needed only for the SECURITY_ATTRIBUTES parameter named in
 # the CreateFileW signature used to open a watched directory; the crate always
@@ -155,7 +155,7 @@ features = [
 # release of `win-error-codes` cannot break this crate and the published manifest leaves it out.
 win-error-codes = { path = "../win-error-codes" }
 
-windows-sys = { version = "0.61.2", default-features = false, features = [
+windows-sys = { version = "0.101.0", default-features = false, features = [
 	"Win32_Foundation",
 	"Win32_Security",
 	"Win32_Storage_FileSystem",

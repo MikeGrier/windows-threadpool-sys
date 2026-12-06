@@ -70,7 +70,7 @@ version = "0.1.0"
 path = "../io-buffers"
 
 [dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 # Win32_System_Threading: the event BlockingEndpoint waits on (M16.6); its
 # CreateEventW takes a SECURITY_ATTRIBUTES, which is gated on Win32_Security.
