@@ -44,7 +44,7 @@ targets = ["x86_64-pc-windows-msvc"]
 serde = ["dep:serde"]
 
 [dependencies]
-windows-sys = { version = "0.61.2", default-features = false, features = [
+windows-sys = { version = "0.101.0", default-features = false, features = [
 	"Win32_Foundation",
 	"Win32_System_SystemInformation",
 	# For `GetCurrentProcess`, which `cpu_set::enumerate` names explicitly so

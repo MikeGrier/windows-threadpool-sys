@@ -61,7 +61,7 @@ win-debugging-sys = { version = "0.0.2", path = "../win-debugging-sys" }
 durable-ioring-events = { version = "0.2.0", path = "../durable-ioring-events" }
 
 [dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = [
     "Win32_Foundation",

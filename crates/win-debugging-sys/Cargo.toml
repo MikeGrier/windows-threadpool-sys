@@ -24,7 +24,7 @@ categories = ["api-bindings", "os::windows-apis", "development-tools::debugging"
 #
 # `Win32_System_Diagnostics_Debug` is `OutputDebugStringW`.
 [dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = ["Win32_System_Diagnostics_Debug"]
 

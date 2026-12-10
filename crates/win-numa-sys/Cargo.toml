@@ -33,7 +33,7 @@ io-buffers = { version = "0.1.0", path = "../io-buffers" }
 # `Win32_System_IO` and `Win32_System_Ioctl` are `DeviceIoControl` and
 # `FSCTL_QUERY_VOLUME_NUMA_INFO`, for asking a handle's volume which node it
 # reports.
-windows-sys = { version = "0.61.2", default-features = false, features = [
+windows-sys = { version = "0.101.0", default-features = false, features = [
 	"Win32_Foundation",
 	"Win32_System_IO",
 	"Win32_System_Ioctl",

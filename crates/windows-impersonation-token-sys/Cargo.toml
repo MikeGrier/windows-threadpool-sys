@@ -30,7 +30,7 @@ targets = ["x86_64-pc-windows-msvc"]
 win-shared-os-owned-handle = { version = "0.1.0", path = "../win-shared-os-owned-handle" }
 
 [dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = [
 	"Win32_Foundation",

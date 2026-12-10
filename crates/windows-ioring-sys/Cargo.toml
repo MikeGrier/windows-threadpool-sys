@@ -107,7 +107,7 @@ targets = ["x86_64-pc-windows-msvc"]
 # that `NumaBuffer` really left: the allocator was the only thing here that
 # reached for it, so a build that still needed it would mean something had been
 # missed. It now belongs to `win-numa-sys`.
-windows-sys = { version = "0.61.2", default-features = false, features = [
+windows-sys = { version = "0.101.0", default-features = false, features = [
 	"Win32_Foundation",
 	"Win32_Security",
 	"Win32_Storage_FileSystem",
@@ -174,7 +174,7 @@ win-pipes-sys = { path = "../win-pipes-sys" }
 # the library as `NumaBuffer` (M22.3), so the feature is a *library* one now
 # and listing it again would wrongly suggest a sample reaches for
 # `VirtualAllocExNuma` on its own.
-windows-sys = { version = "0.61.2", default-features = false, features = [
+windows-sys = { version = "0.101.0", default-features = false, features = [
 	"Win32_System_Ioctl",
 	"Win32_System_SystemInformation",
 ] }

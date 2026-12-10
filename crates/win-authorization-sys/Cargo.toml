@@ -34,7 +34,7 @@ io-buffers = { version = "0.1.0", path = "../io-buffers" }
 # is the SDDL conversions and `GetSecurityInfo`. `Win32_Foundation` is `LocalFree`, which frees what
 # the conversions allocate, and the error codes.
 [dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization"]
 
@@ -44,7 +44,7 @@ features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization"
 # the error-reporting dialog (`SetErrorMode`). None is something this crate offers, and a
 # dev-dependency keeps the features from any consumer.
 [dev-dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 default-features = false
 features = [
 	"Win32_Foundation",
